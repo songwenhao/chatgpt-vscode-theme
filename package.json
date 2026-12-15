@@ -2,7 +2,7 @@
   "name": "chatgpt-vscode-theme",
   "displayName": "ChatGPT Paper Light",
   "description": "The ChatGPT Desktop Proof (paper light) theme: warm paper surfaces (#f9f9ed / #f5f3ed), ink text (#2f312d) and the muted paper-green accent (#3d755d), for VS Code and VS Code forks.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "songwenhao",
   "license": "MIT",
   "author": "chatgpt-vscode-theme contributors",
